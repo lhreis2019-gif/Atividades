@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulverização Agrícola</title>
+</head>
+<body>
+    <h1>Pulverização Agrícola</h1>
+    <form>
+        <p>Nome do Agricultor: <input type="text" id="idNomeAgricultor"></p>
+
+        <p>Tamanho da Lavoura (em acres): <input type="text" id="idTamanhoLavoura"></p>
+
+        <select id="idTipoPulverizacao">
+            <option value="1">Ervas daninhas (R$ 50,00 por acre)</option>
+            <option value="2">Gafanhotos (R$ 100,00 por acre)</option>
+            <option value="3">Broca (R$ 150,00 por acre)</option>
+            <option value="4">Tudo acima (R$ 250,00 por acre)</option>
+        </select>
+
+        <button type="button" id="idBtnCalcular" onclick="btnCalcular()">Calcular</button>
+    </form>
+
+    <h1>Resultado</h1>
+    <p id="idOnResultado"></p>
+
+    <script src="ex05.js"></script>
+</body>
+</html>

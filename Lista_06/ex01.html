@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posto De Combustivel</title>
+</head>
+<body>
+    <h1>Posto de Combustível</h1>
+     <form>
+        <select id="idInMoeda">
+        <option value="Euro">Euro</option>
+        <option value="Libra Esterlina">Libra Esterlina</option>
+        <option value="Dólar">Dólar</option>
+        <option value="Iene">Iene</option>
+        </select>
+
+        <p>Valor a ser convertido: <input type="text" id="idInValor"></p>
+        <button type="button" id="idBtnCalcular" onclick="btnCalcular()">Calcular</button>
+    </form>
+    <h1>Resultado</h1>
+    <p id="idOnResultado"></p>
+    <script src="ex07.js"></script>
+    
+</body>
+</html>

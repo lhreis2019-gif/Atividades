@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo de Volumes e Áreas</title>
+</head>
+<body>
+    <h1>Cálculo de Volumes e Áreas</h1>
+
+    <form>
+        <p>Raio: <input type="number" id="idRaio" step="0.01"></p>
+        <p>Altura (para cone ou cilindro): <input type="number" id="idAltura" step="0.01"></p>
+
+        <select id="idTipoCalculo">
+            <option value="1">Cone Reto</option>
+            <option value="2">Cilindro</option>
+            <option value="3">Esfera</option>
+        </select>
+
+        <button type="button" id="btnCalcular" onclick="btnCalculo()">Calcular</button>
+    </form>
+
+    <h2>Resultado</h2>
+    <p id="idOnResultado"></p>
+
+    <script src="ex07.js"></script>
+    </body>
+    </html>

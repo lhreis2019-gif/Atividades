@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo de Médias</title>
+</head>
+<body>
+    <h1>Cálculo de Médias</h1>
+    <form>
+        <p>Nota 1: <input type="number" id="idNota1" step="0.01"></p>
+        <p>Nota 2: <input type="number" id="idNota2" step="0.01"></p>
+        <p>Nota 3: <input type="number" id="idNota3" step="0.01"></p>
+
+        <select id="idTipoMedia">
+            <option value="1">Média Aritmética</option>
+            <option value="2">Média Ponderada</option>
+            <option value="3">Média Harmônica</option>
+            <option value="4">Média Geométrica</option>
+            <option value="5">Média Quadrática</option>
+        </select>
+
+        <button type="button" id="btnCalcular" onclick="calcularMedia()">Calcular</button>
+    </form>
+
+    <h1>Resultado</h1>
+    <p id="idOnResultado"></p>
+
+    <script src="ex06.js"></script>
+</body>
+</html>
